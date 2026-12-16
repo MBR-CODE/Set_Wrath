@@ -1,6 +1,6 @@
 # Seth Wrath
 
-A third-person action boss fight set in Ancient Egypt, built solo in **Unity and C#**. Fight through undead guardians, claim the Sacred Gear, and face Seth, the god of chaos, in a multi-phase boss battle.
+A third-person action boss fight set in Ancient Egypt, built solo in **Unity and C#**. Fight through undead guardians, claim the Sacred Gear, and face Seth, the god of chaos, in a boss battle.
 
 <!-- TODO: gameplay GIF or screenshot here, e.g. ![Seth Wrath gameplay](docs/gameplay.gif) -->
 
