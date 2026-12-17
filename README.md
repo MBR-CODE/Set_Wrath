@@ -1,11 +1,14 @@
-# Seth Wrath
+# Set Wrath
 
-A third-person action boss fight set in Ancient Egypt, built solo in **Unity and C#**. Fight through undead guardians, claim the Sacred Gear, and face Seth, the god of chaos, in a boss battle.
+My first full game: a third-person action boss fight set in Ancient Egypt, built solo in **Unity and C#**. Fight through undead guardians, claim the Sacred Gear, and face Set, the god of chaos, in a boss battle.
 
-<!-- TODO: gameplay GIF or screenshot here, e.g. ![Seth Wrath gameplay](docs/gameplay.gif) -->
+![Set Wrath combat](Set_Wrath_combat.gif)
 
-**▶ [Download the playable Windows build (v1.0)](https://github.com/MBR-CODE/Seth_Wrath/releases/tag/v1.0)**
-<!-- TODO: ▶ Watch the gameplay video: link -->
+▶ **[Watch the 1-minute gameplay video](https://youtu.be/ApucY4TMpOk)** · 🎮 **[Download the playable Windows build (v1.0)](https://github.com/MBR-CODE/Set_Wrath/releases/tag/v1.0)**
+
+| | | |
+|---|---|---|
+| ![Boss fight](Set_Wrath_boss_wide.jpg) | ![Combat](Set_Wrath_combat_closeup.jpg) | ![Awakening cutscene](Set_Wrath_cutscene.jpg) |
 
 ---
 
@@ -16,7 +19,7 @@ A third-person action boss fight set in Ancient Egypt, built solo in **Unity and
 - **Target lock-on:** locks onto the nearest on-screen enemy and releases automatically when the target leaves the screen or dies.
 - **Camera-relative movement** with root motion on the ground and code-driven movement in the air or while locked on.
 - **Undead enemies:** NavMesh pursuit with root motion, attack combos, hit reactions and stuns.
-- **Seth boss AI (Unity Behavior Graph):** stomp and jump attacks with unblockable area damage, undead summoning, and a meteor shower with distance-based damage falloff.
+- **Set boss AI (Unity Behavior Graph):** stomp and jump attacks with unblockable area damage, undead summoning, and a meteor shower with distance-based damage falloff.
 - **Boss intro cutscene** with Cinemachine camera transitions.
 - **Progression and UI:** Sacred Gear pickup unlocks combat, floating damage numbers colored by combo level, health bars, and victory/defeat screens.
 
@@ -34,7 +37,7 @@ A third-person action boss fight set in Ancient Egypt, built solo in **Unity and
 ## Tech
 
 - Unity 6 (URP), C#
-- Unity Behavior (Behavior Graph) for Seth's AI
+- Unity Behavior (Behavior Graph) for Set's AI
 - NavMesh, Animator with animation events and an upper-body avatar mask
 - Cinemachine, Input System, TextMesh Pro
 
@@ -54,7 +57,7 @@ Animator controllers, the scene, terrain data and prefab setups are also include
 
 ## Opening the project
 
-Third-party art, animation and audio are **not included** in this repository because their licenses don't allow redistribution. The project will open, but models, effects and sounds will be missing. **To play the game, use the build in [Releases](https://github.com/MBR-CODE/Seth_Wrath/releases/tag/v1.0).**
+Third-party art, animation and audio are **not included** in this repository because their licenses don't allow redistribution. The project will open, but models, effects and sounds will be missing. **To play the game, use the build in [Releases](https://github.com/MBR-CODE/Set_Wrath/releases/tag/v1.0).**
 
 If you have the original asset packages:
 
